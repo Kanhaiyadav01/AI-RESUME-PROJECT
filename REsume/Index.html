@@ -15,7 +15,7 @@
 <div class="bg-orb orb2" aria-hidden="true"></div>
 <div class="toast" id="toast" role="alert" aria-live="polite"></div>
 
-<!-- NAVBAR -->
+<!-- NAVBAR section -->
 <nav class="navbar" id="navbar">
   <div class="logo" onclick="location.href='index.html'" role="button" tabindex="0">
     <div class="logo-icon">&gt;</div>
@@ -26,19 +26,10 @@
     <button class="nav-link" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">How it works</button>
   </div>
   <div class="nav-right" id="navRight">
-    <!-- filled by JS based on login state -->
-  </div>
-  <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
+   
 </nav>
 
-<!-- MOBILE MENU -->
-<div class="mobile-menu" id="mobileMenu">
-  <button class="nav-link" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'});closeMobileMenu()">Features</button>
-  <button class="nav-link" onclick="location.href='login.html'">Sign In</button>
-  <button class="nav-cta full" onclick="location.href='upload.html'">Upload Resume</button>
-</div>
+
 
 <!-- HERO -->
 <section class="hero">
